@@ -1,0 +1,8 @@
+{
+  "name": "My Health - AI Powered Wellness",
+  "description": "A comprehensive health monitoring application with AI assistance, specialized dietary guidance, fitness planning, and sports-specific exercises.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
